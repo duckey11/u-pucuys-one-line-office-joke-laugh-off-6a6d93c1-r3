@@ -8,7 +8,7 @@ time, or network access; the output is one fixed string.
 import os
 
 JOKE = (
-    "My manager scheduled a meeting to discuss why we have too many "
+    "My manager summoned a meeting to discuss why we have too many "
     "meetings, then booked a follow-up to decide what the first meeting "
     "decided."
 )
