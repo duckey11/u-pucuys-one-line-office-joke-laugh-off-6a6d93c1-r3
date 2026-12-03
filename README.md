@@ -9,9 +9,9 @@ Entry for the make.fun bounty **One-Line Office Joke Laugh-Off**
 
 ## The joke
 
-> My manager scheduled a meeting to discuss why we have too many meetings, then booked a follow-up to decide what the first meeting decided.
+> My manager summoned a meeting to discuss why we have too many meetings, then booked a follow-up to decide what the first meeting decided.
 
-One line, 138 characters. A manager who fights meeting overload with more
+One line, 137 characters. A manager who fights meeting overload with more
 meetings: the meeting about meetings, then a follow-up to decide what the
 first meeting decided. Fresh office subject, sharp twist, no recycled
 printer or Monday material.
